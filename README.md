@@ -4,7 +4,9 @@ A hybrid application (Web + Desktop) for visualizing chemical equipment paramete
 
 ## Features
 - **Web App (React)**: Upload CSV, View Charts (Chart.js), History, PDF Report.
-- **Desktop App (PyQt5)**: Upload CSV, View Charts (Matplotlib), History.
+
+- **Desktop App (PyQt5)**: Upload CSV, View Charts (Matplotlib),History.
+
 - **Backend (Django)**: Shared API for data processing and storage.
 
 ## Setup Instructions
@@ -21,16 +23,16 @@ A hybrid application (Web + Desktop) for visualizing chemical equipment paramete
 2. Create and activate virtual environment:
    ```bash
    python -m venv venv
-   # Windows
+   # Windows -> powershell
    .\venv\Scripts\activate
    # Linux/Mac
    source venv/bin/activate
    ```
 3. Install dependencies:
    ```bash
-   pip install -r requirements.txt
+   pip install -r requirements.txt 
    ```
-   *(Note: If requirements.txt is missing, install: `django djangorestframework pandas matplotlib pyqt5 requests reportlab django-cors-headers`)*
+   *(Note: If requirements.txt is missing, install: `django djangorestframework pandas matplotlib pyqt5 requests reportlab django-cors-headers`.)*
 4. Run migrations:
    ```bash
    python manage.py migrate
@@ -61,6 +63,7 @@ A hybrid application (Web + Desktop) for visualizing chemical equipment paramete
 
 ### Desktop App Setup
 1. Ensure backend is running.
+
 2. Navigate to `desktop-app/`:
    ```bash
    cd desktop-app
