@@ -1,0 +1,8 @@
+django
+djangorestframework
+pandas
+matplotlib
+pyqt5
+requests
+reportlab
+django-cors-headers
